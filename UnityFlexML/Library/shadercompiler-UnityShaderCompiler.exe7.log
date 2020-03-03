@@ -1,0 +1,32 @@
+Base path: 'C:/Program Files/Unity/Hub/Editor/2019.3.0f6/Editor/Data', plugins path 'C:/Program Files/Unity/Hub/Editor/2019.3.0f6/Editor/Data/PlaybackEngines'
+Cmd: initializeCompiler
+Cmd: compileComputeKernel
+  api=4 insize=12270 outsize=1564 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=4482 outsize=1835 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=2583 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1309 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1306 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=2271 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=64076 outsize=7569 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=706 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=768 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=696 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1283 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1331 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1387 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1273 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=23621 outsize=9502 ok=1

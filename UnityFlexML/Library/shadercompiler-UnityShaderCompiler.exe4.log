@@ -1,0 +1,38 @@
+Base path: 'C:/Program Files/Unity/Hub/Editor/2019.3.0f6/Editor/Data', plugins path 'C:/Program Files/Unity/Hub/Editor/2019.3.0f6/Editor/Data/PlaybackEngines'
+Cmd: initializeCompiler
+Cmd: compileComputeKernel
+  api=4 insize=12270 outsize=1028 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=4482 outsize=1831 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1674 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1320 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1354 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1344 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1835 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=27408 outsize=1326 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=849 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=863 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1162 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1449 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1368 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1296 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=20360 outsize=1699 ok=1
+Cmd: compileComputeKernel
+  api=4 insize=23621 outsize=2627 ok=1
+Cmd: compileSnippet
+  error: 1 plat 4 at (81): 'UNITY_PASS_FORWARDBASE' : macro redefinition\nCompiling Geometry program with UNITY_PASS_FORWARDBASE DIRECTIONAL LIGHTPROBE_SH
+Platform defines: UNITY_ENABLE_REFLECTION_BUFFERS UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS UNITY_PBS_USE_BRDF1 UNITY_SPECCUBE_BOX_PROJECTION UNITY_SPECCUBE_BLENDING UNITY_ENABLE_DETAIL_NORMALMAP SHADER_API_DESKTOP UNITY_COLORSPACE_GAMMA UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_LIGHTMAP_RGBM_ENCODING
+  api=4 type=4 insize=10760 outsize=5378 kw=UNITY_PASS_FORWARDBASE DIRECTIONAL LIGHTPROBE_SH pd=UNITY_ENABLE_REFLECTION_BUFFERS UNITY_USE_DITHER_MASK_FOR_ALPHABLENDED_SHADOWS UNITY_PBS_USE_BRDF1 UNITY_SPECCUBE_BOX_PROJECTION UNITY_SPECCUBE_BLENDING UNITY_ENABLE_DETAIL_NORMALMAP SHADER_API_DESKTOP UNITY_COLORSPACE_GAMMA UNITY_LIGHT_PROBE_PROXY_VOLUME UNITY_LIGHTMAP_RGBM_ENCODING ok=1
