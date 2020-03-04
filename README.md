@@ -1,5 +1,9 @@
 # UnityFlexML
 
+<p align="center">
+    <img width="800" src="Image_SimulationToReal.png" />
+</p>
+
 A simulation environment providing support for PBD soft bodies simulation within Unity3D is used to train a Reinforcement Learning (RL) agent to manipulate soft tissues. 
 
 
