@@ -1,0 +1,28 @@
+# UnityFlexML
+
+A simulation environment providing support for PBD soft bodies simulation within Unity3D is used to train a Reinforcement Learning (RL) agent to manipulate soft tissues. 
+
+
+## How to Run
+
+To run this demo you need to have Unity-64bit (version 2019.3.0 or later) installed on your system. 
+Afterwards, you have to:
+
+1. Clone or download this repo.
+2. Start Unity.
+3. Select 'Open Project' and select the root folder that you have just cloned.
+4. Press 'Play' button for run trajectory.
+
+These scene has been tested with the following configuration: 
+- Windows 10 64-bit, Visual Studio 2017.
+
+
+## Video
+
+[![Video](image)](link "UnityFlexML")
+
+## References
+
+
+Altair Robotics Lab -
+University of Verona
