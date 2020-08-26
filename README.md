@@ -15,9 +15,9 @@ Afterwards, you have to:
 1. Clone or download this repo.
 2. Start Unity.
 3. Select 'Open Project' and select the root folder that you have just cloned.
-4. Press 'Play' button for run trajectory.
+4. Press 'Play' button to run a sample trajectory.
 
-These scene has been tested with the following configuration: 
+This scene has been tested with the following configuration: 
 - Windows 10 64-bit, Visual Studio 2017.
 
 
@@ -26,7 +26,7 @@ These scene has been tested with the following configuration:
 [![Video](image)](link "UnityFlexML")
 
 ## References
-
+Tagliabue, E., Pore, A., Dall’Alba, D., et al. "Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery". IROS (2020).
 
 Altair Robotics Lab -
 University of Verona
