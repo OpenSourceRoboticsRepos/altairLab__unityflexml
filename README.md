@@ -1,9 +1,8 @@
 # UnityFlexML
 
-<p align="center">
-    <img width="800" src="Image_SimulationToReal.png" />
-</p>
-
+<div align="center">
+  <img width="800" src="Image_SimulationToReal.png" alt="unityflexml">
+</div>
 A simulation environment providing support for PBD soft bodies simulation within Unity3D is used to train a Reinforcement Learning (RL) agent to manipulate soft tissues. 
 
 
@@ -22,11 +21,11 @@ This scene has been tested with the following configuration:
 
 
 ## Video
+[![Video](https://www.youtube.com/embed/kB82_3v9P3I/0.jpg)](https://www.youtube.com/embed/kB82_3v9P3I "UnityFlexML")
 
-[![Video](image)](link "UnityFlexML")
 
 ## References
-Tagliabue, E., Pore, A., Dall’Alba, D., et al. "Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery". IROS (2020).
+Tagliabue, E., Pore, A., Dall’Alba, D., et al. ["Soft Tissue Simulation Environment to Learn Manipulation Tasks in Autonomous Robotic Surgery"](https://atlas-itn.eu/wp-content/uploads/2020/11/Amey1.pdf). IROS (2020).
 
 Altair Robotics Lab -
 University of Verona
